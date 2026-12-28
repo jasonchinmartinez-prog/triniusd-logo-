@@ -1,0 +1,1 @@
+Upload logo.png and sized PNG files to the main branch. The SVG embeds a raster image, not a true vector. Metadata decimals are supplied project specifications, not independently verified. The logoURI is prospective until uploaded. Binance acceptance is not guaranteed.
